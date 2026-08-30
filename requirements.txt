@@ -1,0 +1,2 @@
+pipecat-ai[local,silero,faster-whisper,openai,kokoro]
+loguru
