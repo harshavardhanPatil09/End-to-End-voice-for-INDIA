@@ -335,9 +335,3 @@ python main.py
 2. Set up a local virtual environment and test your changes against a running Ollama instance.
 3. Avoid committing `venv/`, `.env`, or log files (covered by [.gitignore](.gitignore)).
 4. Open a pull request with a clear description of your changes and how you tested them.
-
----
-
-## License
-
-No `LICENSE` file is currently included in this repository. Add a `LICENSE` file if you intend to distribute or accept contributions under specific open-source terms.
